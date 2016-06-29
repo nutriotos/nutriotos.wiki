@@ -1,0 +1,1 @@
+[MIT License](https://github.com/nutriotos/nutriotos/blob/master/LICENSE.md) © [Iotos](http://www.iotos.com.br/)
