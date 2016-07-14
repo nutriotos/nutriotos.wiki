@@ -1,5 +1,3 @@
-Welcome to the nutriotos wiki!
-
 **Projeto**
 
 **Objetivo**
