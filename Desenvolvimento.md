@@ -4,10 +4,10 @@
 * Framework Ionic 2
 
 ### Javascript
-* AngularJS
+* Framework AngularJS
 
 ### CSS
-* Stylus
+* Pré-Processador Stylus
 
 ### Backend
 * Firebase 3
