@@ -20,3 +20,5 @@
 ### [Via CEP](https://viacep.com.br/)
 - Preenchimento automático do logradouro quando colocado o CEP.
 - Utilizado na [issue 8](https://github.com/nutriotos/nutriotos/issues/8) e na [issue 9](https://github.com/nutriotos/nutriotos/issues/9)
+
+### [Auth](https://github.com/moroshko/ionic-firebase-auth)
