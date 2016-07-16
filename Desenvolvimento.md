@@ -1,7 +1,19 @@
 ## Stack
 
 ### HTML
-* Framework Ionic 2
+* Framework Ionic
+
+**Instale o Ionic**
+
+Primeiro, instale o Node.js. Depois instale a última versão do Cordova e para esse projeto nós usaremos o Ionic 1.
+
+`$ npm install -g cordova ionic`
+
+**Inicie o projeto**
+
+Crie um projeto Ionic utilizando o template em branco deles.
+
+`$ ionic start nutriotos blank`
 
 ### Javascript
 * Framework AngularJS
