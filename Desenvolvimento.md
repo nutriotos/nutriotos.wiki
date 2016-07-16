@@ -22,3 +22,5 @@
 - Utilizado na [issue 8](https://github.com/nutriotos/nutriotos/issues/8) e na [issue 9](https://github.com/nutriotos/nutriotos/issues/9)
 
 ### [Auth](https://github.com/moroshko/ionic-firebase-auth)
+- Agrupa o cadastro (signup), login (signin) e o reset de senha (resetpassword)
+- Utilizado na [issue 7](https://github.com/nutriotos/nutriotos/issues/7)
